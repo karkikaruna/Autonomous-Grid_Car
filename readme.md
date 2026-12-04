@@ -169,7 +169,7 @@ The robot uses an ESP32 development board connected to an L298N motor driver, wh
 
 ### Circuit Diagram Illustration
 
-![Autonomous Grid Car Circuit Diagram](images/circuit_diagram.png)
+![Autonomous Grid Car Circuit Diagram](images/circuit_diagram.jpg)
 
 ---
 
