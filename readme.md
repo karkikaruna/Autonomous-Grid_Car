@@ -17,7 +17,7 @@ The project consists of two major components:
 
 The system uses the A* algorithm to determine a valid path between the starting and destination cells. The calculated path is converted into directional commands and transmitted to the ESP32 for execution.
 
-## ✨ Features
+## Features
 
 ### 1. Interactive Graphical User Interface
 
@@ -94,7 +94,7 @@ PWM values range from 1 to 255.
 
 ---
 
-## 💻 Software Requirements
+## Software Requirements
 
 | Software / Library | Purpose |
 |---|---|
@@ -189,7 +189,7 @@ The assembled robot uses an ESP32, an L298N motor driver, and two DC motors for 
 
 ---
 
-## ⚙️ Working Principle
+## Working Principle
 
 ### Step 1: Wi-Fi Initialization
 
@@ -304,7 +304,7 @@ The GUI uses these messages to update the robot's estimated position and progres
 ---
 
 
-## 🚀 Installation and Setup
+## Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -410,7 +410,6 @@ The graphical interface should now appear.
 
 ## Project Structure
 
-```text
 /
 │
 ├── grid_car.py
