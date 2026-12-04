@@ -1,6 +1,6 @@
 # 🤖 Autonomous Grid Navigation Robot
 
-An ESP32-based autonomous robotic car that navigates through a configurable grid using the ***A* algorithm***. The system combines Python-based path planning and graphical control with ESP32-based motor control through Wi-Fi communication.
+An ESP32-based autonomous robotic car that navigates through a configurable grid using the ***A * algorithm***. The system combines Python-based path planning and graphical control with ESP32-based motor control through Wi-Fi communication.
 
 The robot calculates an optimal path from a starting position to a destination while avoiding obstacles, then executes the generated movement commands using two DC motors controlled by an L298N motor driver.
 
